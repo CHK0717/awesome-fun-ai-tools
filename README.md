@@ -29,6 +29,7 @@ Perfect for weekend tinkering, inspiration, or just wasting time in delightful w
 - [Kaedim](https://www.kaedim3d.com/) — Convert 2D concept art into usable 3D models (aimed at game artists).  
 - [GANPaint Studio](http://ganpaint.io/) — Interactive GAN editor: add windows to buildings, remove trees, tweak features.  
 - [AI Optical Illusions](https://experiments.withgoogle.com/collection/ai) — A collection of AI-generated visual illusion experiments.  
+- [LobbyClip](https://www.lobbyclip.com/) — Turn two photos of friends, couples or pets into Hotel Lobby-style duo clips; paid AI video, with a separate free PNG layout preview.
 
 ---
 
